@@ -1,0 +1,19 @@
+# Execution Logs and Artifacts
+*.log
+artifacts_*
+checkpoints/
+wandb/
+__pycache__/
+
+# Python Environments
+venv
+env
+.venv
+.vscode/
+
+# Sensitive / Large Data Files
+data/AI_Ultrasound_dataset/ # Folder where you will place UltraBones
+# FIRM EXCLUSION OF CLINICAL DATA
+fann_data/
+*.npz
+*.mrb

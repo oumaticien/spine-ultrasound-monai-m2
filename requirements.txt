@@ -1,0 +1,19 @@
+# Python environment reproducibility file
+# Versions used during the M2 experiment (2025-09-25)
+
+# Core Deep Learning and MONAI
+torch==2.5.1
+numpy==2.0.1
+monai==1.5.0
+
+# Script dependencies and optional/recommended packages (based on log)
+Pillow==11.1.0
+matplotlib
+wandb # Weights & Biases
+psutil==5.9.0
+scikit-image==0.24.0
+scipy==1.13.1
+nibabel==5.3.2
+tqdm==4.67.1
+pandas==2.3.2
+torchvision==0.20.1

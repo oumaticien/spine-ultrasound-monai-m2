@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated Master's thesis."
+type: software
+title: "2D Spine Ultrasound Segmentation via Deep Learning (MONAI and PyTorch) in a Resource-Constrained Context"
+doi: 10.5281/zenodo.XXXXXXXXXX # To be added after publishing a release on Zenodo (see Step 3)
+url: "https://github.com/[YOUR_PROFILE]/spine-ultrasound-monai-m2"
+authors:
+  - family-names: "HAIDARA"
+    given-names: "OUMAR"
+    orcid: "https://orcid.org/0009-0001-3643-9803"
+preferred-citation:
+  type: thesis
+  authors:
+    - family-names: "[YOUR FAMILY NAME]"
+      given-names: "[YOUR FIRST NAME]"
+  title: "Segmentation Échographique 2D du Rachis par Apprentissage Profond (MONAI et PyTorch) dans un Contexte à Ressources Limitées" # Official French Thesis Title
+  institution:
+    name: "École Supérieure Polytechnique de Dakar (ESP) - Master 2 Recherche en Sciences de l'Ingénieur"
+  year: 2025
